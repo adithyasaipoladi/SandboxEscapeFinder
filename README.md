@@ -37,7 +37,7 @@ no secrets or network access.
 Python 3.11 through 3.13 is supported.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/adithyasaipoladi/SandboxEscapeFinder.git
 cd SandboxEscapeFinder
 python3.13 -m venv .venv
 source .venv/bin/activate
